@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Project specific
+input/
+output/
+templates/
+*.pptx
+*.json
+
+# System files
+.DS_Store
